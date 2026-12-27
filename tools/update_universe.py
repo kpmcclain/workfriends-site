@@ -158,6 +158,15 @@ def write_changes(changes):
             shutil.rmtree(stage)
 
 
+def mobile_capacity(text):
+    module = re.search(r'<script type="module" src="/(assets/wf-universe-[a-f0-9]+\.js)"', text)
+    source = (ROOT / module[1]).read_text() if module else text
+    match = re.search(r"mobileNodes:(\d+)", source)
+    if not match:
+        raise ValueError("No mobile capacity in Universe configuration")
+    return int(match[1])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("additions", type=Path, help="Reviewed, publication-safe JSON")
@@ -171,8 +180,7 @@ def main():
             raise ValueError("The two scenes differ; reconcile them before updating")
         updated = merge_additions(current, json.loads(args.additions.read_text()))
         for name, text in texts.items():
-            capacity = re.search(r"mobileNodes:(\d+)", text)
-            if not capacity or len(updated["concepts"]) > int(capacity.group(1)):
+            if len(updated["concepts"]) > mobile_capacity(text):
                 raise ValueError(f"Concepts exceed mobile scene capacity in {name}")
         changes = {name: replace_graph(text, updated) for name, text in texts.items()}
         readme = (ROOT / "README.md").read_text()

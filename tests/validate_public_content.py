@@ -103,9 +103,9 @@ class PublicContentTests(unittest.TestCase):
         self.assertIn("New customers.", home)
         self.assertIn("New channels.", home)
         self.assertIn("New revenue.", home)
-        self.assertIn("Revenue Network for the Creator Economy", home)
+        self.assertIn("You're not hiring one salesperson. You're getting a network.", home)
         self.assertIn("Relationships that do more than open doors.", home)
-        self.assertIn("emerging media, commerce, marketing and technology", home)
+        self.assertIn("We put our relationships to work to help you win business now and build channels that compound.", home)
         for path in ("index.html", "revenue-channels/index.html", "agency-channel-build/index.html"):
             self.assertIn("Revenue Build", Page(path).visible)
         channels = Page("revenue-channels/index.html").visible

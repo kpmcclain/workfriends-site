@@ -27,7 +27,7 @@ class UniverseTests(unittest.TestCase):
 
     def test_mobile_capacity_and_documented_counts(self):
         for text in self.texts.values():
-            self.assertLessEqual(len(self.graph["concepts"]), int(re.search(r"mobileNodes:(\d+)", text)[1]))
+            self.assertLessEqual(len(self.graph["concepts"]), updater.mobile_capacity(text))
         readme = (ROOT / "README.md").read_text()
         self.assertIn(f"{len(self.graph['concepts'])} have public concept labels", readme)
         self.assertIn(f"the {len(self.graph['paths'])} relationships from `#path-data`", readme)

@@ -1,0 +1,23 @@
+
+#home .wf-offer-line{font-size:clamp(14px,1.08vw,17px);line-height:1.45;color:#086b5a;font-weight:610;margin:18px 0 0;text-wrap:pretty}
+.wf-buy-line a{font-size:15px;text-underline-offset:4px;text-decoration:underline}
+.wf-buy-line a:hover{color:#09251e}
+#inquiry-form{scroll-margin-top:94px}
+#inquiry-form .wf-form-intro{padding-top:22px;font-weight:650;color:#086b5a;margin:0 0 20px;font-size:20px;letter-spacing:-.03em}
+#inquiry-form .wf-context{border-block:1px solid #cbdad2;margin:0 0 20px;padding:0 0 1px}
+#inquiry-form .wf-context summary{cursor:pointer;color:#086b5a;font-size:15px;line-height:1.4;font-weight:570;padding:15px 0}
+#inquiry-form .wf-context select,#inquiry-form .wf-context input{max-width:100%;margin-bottom:12px}
+#inquiry-form .wf-context select{white-space:normal}
+#inquiry-form .wf-context .inquiry-timing input{margin:0}
+#inquiry-form .wf-context[open]{padding-bottom:18px}
+#inquiry-form .wf-context[open] summary{margin-bottom:8px}
+#inquiry-form .wf-context .contact-audience-row{display:block}
+#inquiry-form .wf-context label{margin-top:4px}
+#inquiry-form .wf-context .inquiry-timing label{margin-top:0}
+#inquiry-form input,#inquiry-form textarea,#inquiry-form select{font-size:16px}
+#inquiry-form button[type=submit]{height:auto;white-space:normal;line-height:1.4}
+@media(max-width:530px){.page-heading h1.reference-title{font-size:clamp(36px,11vw,54px)}}
+#shop-source{display:block;max-width:100%;width:100%;background:transparent;border:1px solid #b2bdb8;color:inherit;font:inherit;padding:12px;margin-bottom:16px}
+header .nav-dropdown-panel{max-height:calc(100dvh - 118px);overflow-y:auto}
+@media(max-width:900px){header .path-nav.is-open{max-height:calc(100dvh - 78px);overflow-y:auto}header .nav-dropdown-panel{max-height:none;overflow:visible}}
+@media(max-width:550px){#home .wf-offer-line{max-width:32ch;margin-top:15px}#inquiry-form .wf-form-intro{font-size:18px}#inquiry-form .wf-context summary{font-size:14px}}

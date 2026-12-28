@@ -100,12 +100,14 @@ class PublicContentTests(unittest.TestCase):
 
     def test_conversion_scope_preserves_brands_and_paid_engagement(self):
         home = Page("index.html").visible
-        self.assertIn("New customers.", home)
-        self.assertIn("New channels.", home)
-        self.assertIn("New revenue.", home)
+        self.assertIn("Win new clients.", home)
+        self.assertIn("Land sponsors.", home)
+        self.assertIn("Build channels.", home)
         self.assertIn("You're not hiring one salesperson. You're getting a network.", home)
         self.assertIn("Relationships that do more than open doors.", home)
         self.assertIn("We put our relationships to work to help you win business now and build channels that compound.", home)
+        self.assertIn("We help agencies, media companies and creator businesses reach brand buyers, pitch the deal and negotiate terms.", home)
+        self.assertIn("Request a free 20-minute call", home)
         for path in ("index.html", "revenue-channels/index.html", "agency-channel-build/index.html"):
             self.assertIn("Revenue Build", Page(path).visible)
         channels = Page("revenue-channels/index.html").visible

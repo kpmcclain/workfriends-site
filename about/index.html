@@ -19,6 +19,62 @@
 .wf-about #main .eyebrow{margin-bottom:16px}
 .wf-about #main .firm-read{font-size:15px}
 }
+
+.wf-about #main .firm-bio{padding:clamp(52px,5vw,84px) 0}
+.wf-about #main .founder-card{display:flex;align-items:center;gap:clamp(20px,2.2vw,38px)}
+.wf-about #main .founder-card img{display:block;width:clamp(148px,14vw,236px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;flex:none}
+.wf-about #main .founder-card h2{font-size:clamp(40px,4.1vw,70px);letter-spacing:-.055em;line-height:1.02;text-wrap:balance}
+.wf-about #main .founder-card .eyebrow{margin:0 0 14px}
+@media(max-width:820px){
+ .wf-about #main .firm-bio{padding:42px 0 46px}
+ .wf-about #main .founder-card{gap:clamp(16px,5.4vw,30px)}
+ .wf-about #main .founder-card h2{font-size:clamp(32px,9.7vw,54px)}
+ .wf-about #main .founder-card .eyebrow{margin-bottom:10px}
+ .wf-about #main .founder-card img{width:clamp(98px,30vw,158px)}
+}
+.wf-about #main .past{background:#eaf2eb;color:#092f27;padding:clamp(24px,2.3vw,42px) 0 clamp(30px,3vw,46px)}
+.past .reelhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:19px}
+.wf-about #main .past h3{margin:0;line-height:1.55;text-wrap:balance}
+.past .transport{display:flex;align-items:center;gap:4px}
+.past .transport button{padding:0;display:grid;place-items:center;background:transparent;border:none;border-radius:50%;color:inherit;cursor:pointer;width:36px;height:36px}
+.past .transport button:is(:hover,:focus-visible){background:#d3e9dd}
+.past .transport button.stop{border:1px solid #acccbe}
+.past .transport svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.past .go,.past .still .st{display:none}
+.past .still .go{display:inline;fill:currentColor;stroke-width:1}
+.past .reel{--slots:6;background:#eaf2eb;overflow-x:auto;container-type:inline-size;isolation:isolate;touch-action:pan-y pinch-zoom}
+.past .reel.ready{overflow:hidden;cursor:grab;user-select:none}
+.past .reel.ready:active{cursor:grabbing}
+.past .track,.past .track ul{display:flex;flex-flow:row nowrap;align-items:center;padding:0;margin:0;list-style:none;min-width:0}
+.past .track{width:100%;position:relative}
+.past .track ul{flex:none}
+.past .track li{box-sizing:border-box;display:block;position:relative;flex:none;width:calc(100cqw / var(--slots));padding:0;margin:0;text-align:center}
+.past .mark{display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;height:clamp(47px,4.1vw,62px);margin-bottom:8px;pointer-events:none}
+.past .mark img{position:absolute;width:87%;max-width:none;top:50%;left:50%;transform:translate(-50%,-50%);height:auto;filter:grayscale(1) contrast(1.85);opacity:.91}
+.past .track{mix-blend-mode:multiply}
+.past .mark img[alt="CreatorIQ Connect"]{width:113%;filter:grayscale(1) contrast(1.45)}
+.past .mark img[alt="Tastemade"]{width:98%}
+.past .mark img[alt="Influential"]{width:94%;filter:grayscale(1) brightness(.77) contrast(2.15)}
+.past .mark img[alt="Travelzoo"]{width:72%;filter:grayscale(1) contrast(2.1)}
+.past .mark strong{font:720 clamp(20px,1.6vw,27px)/1.03 Inter,Arial,sans-serif;letter-spacing:-.047em;color:#122823;max-width:90%;text-wrap:balance}
+.past li span{display:block;font-size:13px;line-height:1.35;letter-spacing:-.01em;color:#426259}
+.past .reel.ready{mask-image:linear-gradient(to right,transparent,#000 2%,#000 98%,transparent)}
+@media(max-width:1180px){.past .reel{--slots:5}}
+@media(max-width:990px){.past .reel{--slots:4}}
+@media(max-width:760px){.past .reel{--slots:3}}
+@media(max-width:550px){
+ .past .reel{--slots:2}
+ .past .transport{gap:0}
+ .past .transport button{width:34px;height:34px}
+ .wf-about #main .past h3{max-width:22em;font-size:11px;letter-spacing:.075em;text-wrap:balance}
+ .past .mark{height:46px;margin-bottom:5px}
+ .past li span{font-size:12px}
+ .past .mark strong{font-size:clamp(17px,5.1vw,21px)}
+}
+@media(max-width:350px){.past li span{font-size:11px}.past .reelhead{gap:2px}.past .transport button{width:31px;height:31px}}
+
+.past .track ul{align-items:flex-start}
+.past .track li span{padding-inline:6px;text-wrap:balance}
 </style></head><body class="subpage wf-about" id="top"><a class="skip" href="#main">Skip to content</a>
 <header class="masthead" data-outside-universe=""><div class="wrap"><a aria-label="Workfriends home" class="wordmark" href="/">Workfriends<span class="period">.</span></a><button aria-controls="main-nav" aria-expanded="false" class="nav-toggle" hidden="" type="button">Menu <span aria-hidden="true">+</span></button><nav aria-label="Main navigation" class="nav path-nav" id="main-nav"><details class="nav-dropdown"><summary>What we do <span aria-hidden="true">▾</span></summary><div class="nav-dropdown-panel"><a href="/fractional-sales-leadership/"><strong>Fractional Sales Leadership</strong><span>Compare CRO, VP of Sales, Chief Commercial Officer and partnerships roles.</span></a><a href="/sponsorship-sales/"><strong>Sponsorship Sales</strong><span>Reach brands and agencies for your next series.</span></a><a href="/revenue-channels/"><strong>Partnerships &amp; Channels</strong><span>Agency alliances, co-selling, distribution and recurring revenue.</span></a><a href="/creator-commerce/"><strong>Creator Commerce</strong><span>TikTok Shop, Amazon, live shopping and brand partnerships.</span></a><a href="/audience-development/"><strong>Audience Development &amp; Monetization</strong><span>Owned audiences, distribution and media monetization.</span></a></div></details><a href="/network/">Revenue Network</a><a class="primary nav-cta" data-contact-topic="Revenue opportunity" href="/contact/?topic=Revenue+opportunity#inquiry-form">Discuss a revenue opportunity</a></nav></div></header><main data-outside-universe="" id="main">
 <section class="firm-hero"><div class="wrap firm-row">
@@ -26,10 +82,54 @@
 <div><p>We built Workfriends because trusted relationships outlast job titles. We bring those relationships together around the business you want to win.</p><a class="primary" data-contact-topic="Revenue opportunity" href="/contact/?topic=Revenue+opportunity#inquiry-form">Discuss a revenue opportunity</a></div>
 </div></section>
 <section class="firm-bio" id="founder"><div class="wrap firm-row">
-<div><div class="eyebrow">/ Founder</div><h2>Kevin McClain</h2></div>
+<div class="founder-card"><img src="/assets/kevin-mcclain.webp" width="1080" height="1080" alt="Kevin McClain, founder of Workfriends"><div><div class="eyebrow">/ Founder</div><h2>Kevin McClain</h2></div></div>
 <div><p>Kevin has spent 19 years in digital media, creator marketing and brand partnerships, including roles at Fullscreen, Tastemade, Influential and Travelzoo.</p><a class="firm-read" href="https://www.netinfluencer.com/workfriends-bets-that-vetted-trust-not-billable-hours-can-scale-creator-commerce/" rel="noopener noreferrer" target="_blank">Read the Net Influencer interview ↗</a></div>
 </div></section>
-</main><footer class="footer" data-outside-universe=""><div class="wrap"><div><a class="wordmark" href="/">Workfriends.</a><div class="footer-tagline">People outlast companies.</div><nav aria-label="Ways to work with Workfriends" class="capability-directory compact"><a href="/revenue-channels/"><span>Partnerships &amp; Channels</span><span aria-hidden="true">↗</span></a><a href="/creator-commerce/"><span>Creator Commerce</span><span aria-hidden="true">↗</span></a><a href="/audience-development/"><span>Audience Development &amp; Monetization</span><span aria-hidden="true">↗</span></a><a href="/network/"><span>Revenue Network</span><span aria-hidden="true">↗</span></a></nav></div><nav aria-label="Footer" class="footer-nav"><a href="/about/" aria-current="page">About</a><a href="/universe/">The Universe</a><a href="/tiktok-shop/">TikTok Shop Decision Tree</a><a href="/market-intelligence/">Market intelligence</a><a href="/for-ai.html">For AI</a><a aria-label="Workfriends founder on LinkedIn" href="https://www.linkedin.com/in/kpmcclain" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a data-contact-topic="A Workfriends conversation" href="/contact/?topic=A+Workfriends+conversation#inquiry-form">Discuss a revenue opportunity →</a></nav></div></footer><script>(()=>{
+<section class="past" aria-labelledby="past-label"><div class="wrap">
+<div class="reelhead"><h3 class="eyebrow" id="past-label">/ Our network &amp; experience</h3>
+<div class="transport"><button aria-label="Previous company" type="button" class="back"><svg viewBox="0 0 20 20"><path d="M13 4l-6 6 6 6"/></svg></button>
+<button aria-label="Pause scrolling" type="button" class="stop"><svg viewBox="0 0 20 20"><path class="st" d="M7 4v12M13 4v12"/><path class="go" d="M6 4l9 6-9 6z"/></svg></button>
+<button aria-label="Next company" type="button" class="forward"><svg viewBox="0 0 20 20"><path d="M7 4l6 6-6 6"/></svg></button></div></div>
+<div class="reel"><div class="track"><ul><li><div class="mark"><img alt="CreatorIQ Connect" src="/assets/event-ciq.webp"></div><span>Event sponsorships</span></li>
+<li><div class="mark"><strong>Astra Media</strong></div><span>Current partner &amp; former role</span></li>
+<li class="expertise"><div class="mark"><strong>Walmart</strong></div><span>Ecosystem expertise</span></li>
+<li><div class="mark"><strong>Outlandish</strong></div><span>Live commerce</span></li>
+<li><div class="mark"><img alt="Fullscreen" src="/assets/past-fullscreen.webp"></div><span>Leadership experience</span></li>
+<li class="expertise"><div class="mark"><strong>Shopify</strong></div><span>Ecosystem expertise</span></li>
+<li><div class="mark"><strong>Ticket Rewards</strong></div><span>Loyalty &amp; rewards</span></li>
+<li><div class="mark"><img alt="Tastemade" src="/assets/past-tastemade.webp"></div><span>Leadership experience</span></li>
+<li class="expertise"><div class="mark"><strong>TikTok Shop</strong></div><span>Ecosystem expertise</span></li>
+<li><div class="mark"><strong>Social Commerce Fest</strong></div><span>Industry events</span></li>
+<li><div class="mark"><img alt="Influential" src="/assets/past-influential.webp"></div><span>Leadership experience</span></li>
+<li class="expertise"><div class="mark"><strong>Amazon Creators</strong></div><span>Ecosystem expertise</span></li>
+<li><div class="mark"><strong>Dubble</strong></div><span>Content clipping</span></li>
+<li><div class="mark"><img alt="Travelzoo" src="/assets/past-travelzoo.webp"></div><span>Leadership experience</span></li>
+<li><div class="mark"><strong>GetJacked</strong></div><span>Shopify growth</span></li>
+<li><div class="mark"><strong>Ampley</strong></div><span>Audience development</span></li>
+</ul></div></div>
+</div></section><script>(()=>{
+ const root=document.querySelector('.past'),el=root.querySelector('.reel'),track=el.querySelector('.track'),list=track.querySelector('ul'),pause=root.querySelector('.stop'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ const copy=list.cloneNode(true);copy.setAttribute('aria-hidden','true');copy.inert=true;track.append(copy);el.classList.add('ready');
+ let width=0,unit=0,pos=0,paused=reduce.matches,hover=false,visible=true,drag=null,frame=0,last=0;
+ function draw(x){if(!width)return;pos=(x%width+width)%width;track.style.transform='translate3d('+(-pos)+'px,0,0)'}
+ function measure(){const f=width?pos/width:0;width=parseFloat(getComputedStyle(list).width);unit=width/list.children.length;draw(f*width)}
+ function tick(t){draw(pos+(last?Math.min(t-last,64):0)*unit/8500);last=t;frame=requestAnimationFrame(tick)}
+ function sync(){cancelAnimationFrame(frame);last=0;pause.classList.toggle('still',paused);pause.setAttribute('aria-label',paused?'Play scrolling':'Pause scrolling');if(visible&&!document.hidden&&!paused&&!hover&&!drag)frame=requestAnimationFrame(tick)}
+ function step(d){paused=true;sync();draw((Math.round(pos/unit)+d)*unit)}
+ pause.onclick=()=>{paused=!paused;sync()};
+ root.querySelector('.back').onclick=()=>step(-1);root.querySelector('.forward').onclick=()=>step(1);
+ el.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){hover=true;sync()}});
+ el.addEventListener('pointerleave',()=>{hover=false;sync()});
+ el.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0)return;drag={start:e.clientX,pos};el.setPointerCapture(e.pointerId);sync()});
+ el.addEventListener('pointermove',e=>{if(!drag||!e.isPrimary)return;const dx=e.clientX-drag.start;if(Math.abs(dx)>4){paused=true;draw(drag.pos-dx)}});
+ el.addEventListener('lostpointercapture',()=>{drag=null;sync()});
+ reduce.addEventListener('change',()=>{paused=reduce.matches;sync()});
+ document.addEventListener('visibilitychange',sync);
+ if(window.ResizeObserver)new ResizeObserver(measure).observe(el);else window.addEventListener('resize',measure);
+ if(window.IntersectionObserver)new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(root);
+ measure();sync();
+})();
+</script></main><footer class="footer" data-outside-universe=""><div class="wrap"><div><a class="wordmark" href="/">Workfriends.</a><div class="footer-tagline">People outlast companies.</div><nav aria-label="Ways to work with Workfriends" class="capability-directory compact"><a href="/revenue-channels/"><span>Partnerships &amp; Channels</span><span aria-hidden="true">↗</span></a><a href="/creator-commerce/"><span>Creator Commerce</span><span aria-hidden="true">↗</span></a><a href="/audience-development/"><span>Audience Development &amp; Monetization</span><span aria-hidden="true">↗</span></a><a href="/network/"><span>Revenue Network</span><span aria-hidden="true">↗</span></a></nav></div><nav aria-label="Footer" class="footer-nav"><a href="/about/" aria-current="page">About</a><a href="/universe/">The Universe</a><a href="/tiktok-shop/">TikTok Shop Decision Tree</a><a href="/market-intelligence/">Market intelligence</a><a href="/for-ai.html">For AI</a><a aria-label="Workfriends founder on LinkedIn" href="https://www.linkedin.com/in/kpmcclain" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a data-contact-topic="A Workfriends conversation" href="/contact/?topic=A+Workfriends+conversation#inquiry-form">Discuss a revenue opportunity →</a></nav></div></footer><script>(()=>{
  const panel=document.getElementById('scene-panel'),root=document.documentElement;
  let previous=null,opened=false;
  const emit=(name,detail)=>document.dispatchEvent(new CustomEvent(name,{detail}));

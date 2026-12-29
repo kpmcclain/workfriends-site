@@ -107,7 +107,8 @@ class PublicContentTests(unittest.TestCase):
         self.assertIn("Relationships that do more than open doors.", home)
         self.assertIn("We put our relationships to work to help you win business now and build channels that compound.", home)
         self.assertIn("We use our relationships to get you in front of the right buyers and partners. Then we help you shape the deal and close it.", home)
-        self.assertIn("Request a free 20-minute call", home)
+        self.assertIn("Let’s talk revenue", home)
+        self.assertIn("The first 20-minute call is free",home)
         for path in ("index.html", "revenue-channels/index.html", "agency-channel-build/index.html"):
             self.assertIn("Revenue Build", Page(path).visible)
         channels = Page("revenue-channels/index.html").visible
@@ -125,7 +126,16 @@ class PublicContentTests(unittest.TestCase):
         for path in ROOT.rglob("*.html"):
             page = Page(path.relative_to(ROOT))
             for name in ("Outlandish", "Astra Media", "Ampley", "Dubble", "Get Live", "Social Commerce Fest"):
-                self.assertNotIn(name, page.visible)
+                # Only the approved organization and caption pairs in the About carousel.
+                captions = {"Outlandish": "Live commerce", "Astra Media": "Current partner & former role",
+                            "Ampley": "Audience development", "Dubble": "Content clipping",
+                            "Social Commerce Fest": "Industry events"}
+                if path == ROOT / "about/index.html" and name in captions:
+                    self.assertEqual(page.visible.count(name), 1)
+                    entry = page.visible.partition("Our network & experience")[2]
+                    self.assertIn(name + " " + captions[name], entry)
+                else:
+                    self.assertNotIn(name, page.visible)
             self.assertNotIn("100M+", page.visible)
             self.assertNotIn("$1.4B", page.visible)
             self.assertNotIn("All upside. No overhead", page.visible)

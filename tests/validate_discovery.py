@@ -76,5 +76,14 @@ class DiscoveryTests(unittest.TestCase):
                 self.assertEqual(sum(s.startswith('/assets/wf-leads-') for s in d.values('script','src')),1,k)
             if d.values('form','action'):
                 self.assertIn('source',d.values('select','name'),k)
+                if k=='/contact/':
+                    # The short contact form uses first-touch automatic attribution.
+                    script=next(src for src in d.values('script','src') if src.startswith('/assets/wf-leads-'))
+                    tracker=(ROOT/script[1:]).read_text()
+                    for field in ('referrer_host','utm_source','cta_page','landing_page'):
+                        self.assertIn(field,tracker)
+                    self.assertEqual({a.get('name') for tag,a in d.elements if 'required' in a},{'name','email','situation'})
+                    self.assertNotIn('company_or_project', d.values('input','name'))
+
                 self.assertIn('situation',d.values('textarea','name'),k)
 if __name__=='__main__':unittest.main()

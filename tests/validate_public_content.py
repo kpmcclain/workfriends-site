@@ -96,7 +96,10 @@ class PublicContentTests(unittest.TestCase):
         tiktok = Page("tiktok-shop/index.html").visible
         self.assertIn("agreed scope and fee before work begins", tiktok)
         self.assertNotIn("free Market Opportunity Snapshot", tiktok)
-        self.assertIn("scoped separately as paid work", Page("contact/index.html").visible)
+        contact = Page("contact/index.html").visible
+        self.assertIn("free 20-minute call", contact)
+        self.assertIn("Aligned incentives. We win when you win.", contact)
+        self.assertNotIn("scoped separately as paid work", contact)
 
     def test_conversion_scope_preserves_brands_and_paid_engagement(self):
         home = Page("index.html").visible
